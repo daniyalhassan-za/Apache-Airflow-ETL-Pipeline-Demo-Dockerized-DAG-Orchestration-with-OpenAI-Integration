@@ -1,0 +1,133 @@
+[2025-06-19T22:45:42.134+0000] {processor.py:161} INFO - Started process (PID=2280) to work on /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:45:42.135+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/openai_dag.py for tasks to queue
+[2025-06-19T22:45:42.135+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:45:42.135+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:45:42.140+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:45:42.139+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/openai_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/openai_dag.py", line 20, in <module>
+    with DAG(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dag.py", line 498, in __init__
+    validate_key(dag_id)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/utils/helpers.py", line 57, in validate_key
+    raise AirflowException(
+airflow.exceptions.AirflowException: The key 'Push OpenAI Data' has to be made of alphanumeric characters, dashes, dots and underscores exclusively
+[2025-06-19T22:45:42.140+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:45:42.152+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/openai_dag.py took 0.022 seconds
+[2025-06-19T22:45:51.230+0000] {processor.py:161} INFO - Started process (PID=2287) to work on /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:45:51.232+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/openai_dag.py for tasks to queue
+[2025-06-19T22:45:51.234+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:45:51.233+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:45:51.251+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:45:51.250+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/openai_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/openai_dag.py", line 25, in <module>
+    trigger_push = TriggerDagRunOperator(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/trigger_dagrun.py", line 122, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 793, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to TriggerDagRunOperator (task_id: trigger_push_data_dag). Invalid arguments were:
+**kwargs: {'python_callable': <function trigger_push_dag at 0xffff7ec0b4c0>}
+[2025-06-19T22:45:51.251+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:45:51.274+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/openai_dag.py took 0.051 seconds
+[2025-06-19T22:46:22.131+0000] {processor.py:161} INFO - Started process (PID=2344) to work on /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:46:22.132+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/openai_dag.py for tasks to queue
+[2025-06-19T22:46:22.134+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:46:22.134+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:46:22.145+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:46:22.144+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/openai_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/openai_dag.py", line 25, in <module>
+    trigger_push = TriggerDagRunOperator(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/trigger_dagrun.py", line 122, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 793, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to TriggerDagRunOperator (task_id: trigger_push_data_dag). Invalid arguments were:
+**kwargs: {'python_callable': <function trigger_push_dag at 0xffff7ec0bee0>}
+[2025-06-19T22:46:22.146+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:46:22.162+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/openai_dag.py took 0.048 seconds
+[2025-06-19T22:46:52.952+0000] {processor.py:161} INFO - Started process (PID=2400) to work on /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:46:52.953+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/openai_dag.py for tasks to queue
+[2025-06-19T22:46:52.954+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:46:52.954+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:46:52.964+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:46:52.962+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/openai_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/openai_dag.py", line 25, in <module>
+    trigger_push = TriggerDagRunOperator(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/trigger_dagrun.py", line 122, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 793, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to TriggerDagRunOperator (task_id: trigger_push_data_dag). Invalid arguments were:
+**kwargs: {'python_callable': <function trigger_push_dag at 0xffff88ec3e50>}
+[2025-06-19T22:46:52.965+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:46:52.984+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/openai_dag.py took 0.036 seconds
+[2025-06-19T22:47:23.544+0000] {processor.py:161} INFO - Started process (PID=2457) to work on /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:47:23.545+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/openai_dag.py for tasks to queue
+[2025-06-19T22:47:23.547+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:47:23.546+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:47:23.557+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:47:23.555+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/openai_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/openai_dag.py", line 25, in <module>
+    trigger_push = TriggerDagRunOperator(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/trigger_dagrun.py", line 122, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 793, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to TriggerDagRunOperator (task_id: trigger_push_data_dag). Invalid arguments were:
+**kwargs: {'python_callable': <function trigger_push_dag at 0xffff7ec0b5e0>}
+[2025-06-19T22:47:23.557+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:47:23.573+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/openai_dag.py took 0.035 seconds
+[2025-06-19T22:47:54.437+0000] {processor.py:161} INFO - Started process (PID=2514) to work on /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:47:54.438+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/openai_dag.py for tasks to queue
+[2025-06-19T22:47:54.443+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:47:54.439+0000] {dagbag.py:538} INFO - Filling up the DagBag from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:47:54.466+0000] {logging_mixin.py:188} INFO - [2025-06-19T22:47:54.464+0000] {dagbag.py:348} ERROR - Failed to import: /opt/airflow/dags/openai_dag.py
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/dagbag.py", line 344, in parse
+    loader.exec_module(new_module)
+  File "<frozen importlib._bootstrap_external>", line 843, in exec_module
+  File "<frozen importlib._bootstrap>", line 219, in _call_with_frames_removed
+  File "/opt/airflow/dags/openai_dag.py", line 25, in <module>
+    trigger_push = TriggerDagRunOperator(
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/trigger_dagrun.py", line 122, in __init__
+    super().__init__(**kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 437, in apply_defaults
+    result = func(self, **kwargs, default_args=default_args)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/baseoperator.py", line 793, in __init__
+    raise AirflowException(
+airflow.exceptions.AirflowException: Invalid arguments were passed to TriggerDagRunOperator (task_id: trigger_push_data_dag). Invalid arguments were:
+**kwargs: {'python_callable': <function trigger_push_dag at 0xffff84dbcc10>}
+[2025-06-19T22:47:54.466+0000] {processor.py:842} WARNING - No viable dags retrieved from /opt/airflow/dags/openai_dag.py
+[2025-06-19T22:47:54.497+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/openai_dag.py took 0.069 seconds

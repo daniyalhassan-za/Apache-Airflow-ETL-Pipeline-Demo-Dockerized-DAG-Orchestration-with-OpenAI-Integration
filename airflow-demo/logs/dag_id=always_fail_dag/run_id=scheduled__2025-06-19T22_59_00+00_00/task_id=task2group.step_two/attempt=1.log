@@ -1,0 +1,25 @@
+[2025-06-19T23:00:01.691+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: always_fail_dag.task2group.step_two scheduled__2025-06-19T22:59:00+00:00 [queued]>
+[2025-06-19T23:00:01.697+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: always_fail_dag.task2group.step_two scheduled__2025-06-19T22:59:00+00:00 [queued]>
+[2025-06-19T23:00:01.697+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-06-19T23:00:01.703+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): task2group.step_two> on 2025-06-19 22:59:00+00:00
+[2025-06-19T23:00:01.705+0000] {standard_task_runner.py:60} INFO - Started process 218 to run task
+[2025-06-19T23:00:01.706+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'always_fail_dag', 'task2group.step_two', 'scheduled__2025-06-19T22:59:00+00:00', '--job-id', '76', '--raw', '--subdir', 'DAGS_FOLDER/alway_fail_dag.py', '--cfg-path', '/tmp/tmplf14qeyo']
+[2025-06-19T23:00:01.707+0000] {standard_task_runner.py:88} INFO - Job 76: Subtask task2group.step_two
+[2025-06-19T23:00:01.727+0000] {task_command.py:423} INFO - Running <TaskInstance: always_fail_dag.task2group.step_two scheduled__2025-06-19T22:59:00+00:00 [running]> on host 6023248d2459
+[2025-06-19T23:00:01.756+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='always_fail_dag' AIRFLOW_CTX_TASK_ID='task2group.step_two' AIRFLOW_CTX_EXECUTION_DATE='2025-06-19T22:59:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-06-19T22:59:00+00:00'
+[2025-06-19T23:00:01.756+0000] {alway_fail_dag.py:14} INFO - Step two running
+[2025-06-19T23:00:01.757+0000] {taskinstance.py:2698} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/models/taskinstance.py", line 433, in _execute_task
+    result = execute_callable(context=context, **execute_callable_kwargs)
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 199, in execute
+    return_value = self.execute_callable()
+  File "/home/airflow/.local/lib/python3.8/site-packages/airflow/operators/python.py", line 216, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+  File "/opt/airflow/dags/alway_fail_dag.py", line 15, in step_two
+    raise Exception("Step two failed intentionally")
+Exception: Step two failed intentionally
+[2025-06-19T23:00:01.760+0000] {taskinstance.py:1138} INFO - Marking task as FAILED. dag_id=always_fail_dag, task_id=task2group.step_two, execution_date=20250619T225900, start_date=20250619T230001, end_date=20250619T230001
+[2025-06-19T23:00:01.764+0000] {standard_task_runner.py:107} ERROR - Failed to execute job 76 for task task2group.step_two (Step two failed intentionally; 218)
+[2025-06-19T23:00:01.809+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 1
+[2025-06-19T23:00:01.819+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

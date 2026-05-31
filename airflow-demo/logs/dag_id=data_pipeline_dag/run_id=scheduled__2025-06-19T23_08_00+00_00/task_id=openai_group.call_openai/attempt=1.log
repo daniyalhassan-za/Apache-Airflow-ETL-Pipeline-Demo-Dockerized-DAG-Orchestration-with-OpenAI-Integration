@@ -1,0 +1,14 @@
+[2025-06-19T23:09:01.635+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: data_pipeline_dag.openai_group.call_openai scheduled__2025-06-19T23:08:00+00:00 [queued]>
+[2025-06-19T23:09:01.639+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: data_pipeline_dag.openai_group.call_openai scheduled__2025-06-19T23:08:00+00:00 [queued]>
+[2025-06-19T23:09:01.639+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-06-19T23:09:01.644+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): openai_group.call_openai> on 2025-06-19 23:08:00+00:00
+[2025-06-19T23:09:01.647+0000] {standard_task_runner.py:60} INFO - Started process 456 to run task
+[2025-06-19T23:09:01.649+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'data_pipeline_dag', 'openai_group.call_openai', 'scheduled__2025-06-19T23:08:00+00:00', '--job-id', '123', '--raw', '--subdir', 'DAGS_FOLDER/my_dag.py', '--cfg-path', '/tmp/tmpj7jv1sj9']
+[2025-06-19T23:09:01.649+0000] {standard_task_runner.py:88} INFO - Job 123: Subtask openai_group.call_openai
+[2025-06-19T23:09:01.669+0000] {task_command.py:423} INFO - Running <TaskInstance: data_pipeline_dag.openai_group.call_openai scheduled__2025-06-19T23:08:00+00:00 [running]> on host 6023248d2459
+[2025-06-19T23:09:01.699+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='data_pipeline_dag' AIRFLOW_CTX_TASK_ID='openai_group.call_openai' AIRFLOW_CTX_EXECUTION_DATE='2025-06-19T23:08:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-06-19T23:08:00+00:00'
+[2025-06-19T23:09:01.703+0000] {my_dag.py:18} INFO - Processed: Processed by OpenAI: Sample data from source
+[2025-06-19T23:09:01.707+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-06-19T23:09:01.711+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=data_pipeline_dag, task_id=openai_group.call_openai, execution_date=20250619T230800, start_date=20250619T230901, end_date=20250619T230901
+[2025-06-19T23:09:01.750+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-06-19T23:09:01.759+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check

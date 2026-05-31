@@ -1,0 +1,14 @@
+[2025-06-19T23:26:02.515+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: data_pipeline_dag.push_data_group.push_data scheduled__2025-06-19T23:25:00+00:00 [queued]>
+[2025-06-19T23:26:02.519+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: data_pipeline_dag.push_data_group.push_data scheduled__2025-06-19T23:25:00+00:00 [queued]>
+[2025-06-19T23:26:02.519+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-06-19T23:26:02.523+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): push_data_group.push_data> on 2025-06-19 23:25:00+00:00
+[2025-06-19T23:26:02.525+0000] {standard_task_runner.py:60} INFO - Started process 898 to run task
+[2025-06-19T23:26:02.527+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'data_pipeline_dag', 'push_data_group.push_data', 'scheduled__2025-06-19T23:25:00+00:00', '--job-id', '213', '--raw', '--subdir', 'DAGS_FOLDER/my_dag.py', '--cfg-path', '/tmp/tmpv0sqd152']
+[2025-06-19T23:26:02.528+0000] {standard_task_runner.py:88} INFO - Job 213: Subtask push_data_group.push_data
+[2025-06-19T23:26:02.545+0000] {task_command.py:423} INFO - Running <TaskInstance: data_pipeline_dag.push_data_group.push_data scheduled__2025-06-19T23:25:00+00:00 [running]> on host 6023248d2459
+[2025-06-19T23:26:02.572+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='data_pipeline_dag' AIRFLOW_CTX_TASK_ID='push_data_group.push_data' AIRFLOW_CTX_EXECUTION_DATE='2025-06-19T23:25:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-06-19T23:25:00+00:00'
+[2025-06-19T23:26:02.576+0000] {my_dag.py:24} INFO - Pushed: Processed by OpenAI: Sample data from source
+[2025-06-19T23:26:02.577+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-06-19T23:26:02.579+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=data_pipeline_dag, task_id=push_data_group.push_data, execution_date=20250619T232500, start_date=20250619T232602, end_date=20250619T232602
+[2025-06-19T23:26:02.627+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-06-19T23:26:02.637+0000] {taskinstance.py:3280} INFO - 0 downstream tasks scheduled from follow-on schedule check

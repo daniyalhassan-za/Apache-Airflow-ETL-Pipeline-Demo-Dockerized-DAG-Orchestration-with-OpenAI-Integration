@@ -1,0 +1,14 @@
+[2025-06-19T23:15:00.680+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: always_fail_dag.task1group.step_one scheduled__2025-06-19T23:14:00+00:00 [queued]>
+[2025-06-19T23:15:00.685+0000] {taskinstance.py:1956} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: always_fail_dag.task1group.step_one scheduled__2025-06-19T23:14:00+00:00 [queued]>
+[2025-06-19T23:15:00.686+0000] {taskinstance.py:2170} INFO - Starting attempt 1 of 1
+[2025-06-19T23:15:00.694+0000] {taskinstance.py:2191} INFO - Executing <Task(PythonOperator): task1group.step_one> on 2025-06-19 23:14:00+00:00
+[2025-06-19T23:15:00.696+0000] {standard_task_runner.py:60} INFO - Started process 599 to run task
+[2025-06-19T23:15:00.698+0000] {standard_task_runner.py:87} INFO - Running: ['***', 'tasks', 'run', 'always_fail_dag', 'task1group.step_one', 'scheduled__2025-06-19T23:14:00+00:00', '--job-id', '151', '--raw', '--subdir', 'DAGS_FOLDER/alway_fail_dag.py', '--cfg-path', '/tmp/tmp76nrj_81']
+[2025-06-19T23:15:00.699+0000] {standard_task_runner.py:88} INFO - Job 151: Subtask task1group.step_one
+[2025-06-19T23:15:00.723+0000] {task_command.py:423} INFO - Running <TaskInstance: always_fail_dag.task1group.step_one scheduled__2025-06-19T23:14:00+00:00 [running]> on host 6023248d2459
+[2025-06-19T23:15:00.760+0000] {taskinstance.py:2480} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='always_fail_dag' AIRFLOW_CTX_TASK_ID='task1group.step_one' AIRFLOW_CTX_EXECUTION_DATE='2025-06-19T23:14:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2025-06-19T23:14:00+00:00'
+[2025-06-19T23:15:00.761+0000] {alway_fail_dag.py:9} INFO - Step one running
+[2025-06-19T23:15:00.761+0000] {python.py:201} INFO - Done. Returned value was: None
+[2025-06-19T23:15:00.765+0000] {taskinstance.py:1138} INFO - Marking task as SUCCESS. dag_id=always_fail_dag, task_id=task1group.step_one, execution_date=20250619T231400, start_date=20250619T231500, end_date=20250619T231500
+[2025-06-19T23:15:00.795+0000] {local_task_job_runner.py:234} INFO - Task exited with return code 0
+[2025-06-19T23:15:00.810+0000] {taskinstance.py:3280} INFO - 1 downstream tasks scheduled from follow-on schedule check
